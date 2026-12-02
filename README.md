@@ -1,7 +1,7 @@
 <p align="center"><img src="https://raw.githubusercontent.com/bede-lau/bede-lau/main/assets/orbit-banner.svg" alt="A star field and orbital rings with software, hardware and design" width="100%" /></p>
 
 <h1 align="center">Bede Lau</h1>
-<p align="center">EE student @ KCL · SWE · 11x hackathon winner</p>
+<p align="center">EE student @ KCL · SWE · 12x hackathon winner</p>
 <p align="center"><a href="https://bede-lau.github.io/">Portfolio</a> · <a href="https://www.linkedin.com/in/bede-lau/">LinkedIn</a> · <a href="mailto:bedelau59@gmail.com">Email</a></p>
 
 Started with computer vision, quantitative finance, multi-agent systems, and ERP data pipelines. Getting into avionics, submersibles, robotics, and photonics.
